@@ -1,0 +1,25 @@
+# Uploads
+uploads/*
+!uploads/.htaccess
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+config/local.php
+
+# Temporary files
+tmp/
+temp/
